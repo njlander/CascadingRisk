@@ -1,0 +1,16 @@
+# Python virtual environments
+venv*/
+.venv*/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node / JS deps (Obsidian plugin)
+**/node_modules/
+
+# Obsidian workspace/config
+.obsidian/
+
+# Generated files
+*.html

@@ -1,0 +1,106 @@
+Immediate Upstream,Node,Immediate Downstream
+Meals,C - Food Insecurity,Patients
+,C - Food Insecurity,Staff
+Extreme Temperature,C - Health and Wellbeing,Patients
+Meals,C - Health and Wellbeing,Staff
+Medicine,C - Health and Wellbeing,
+,C - Power Failure,
+Clean Water,C - Water Insecurity,Patients
+,C - Water Insecurity,Staff
+Water Pipeline,Clean Water,C - Water Insecurity
+,Clean Water,Hospital
+,Clean Water,Kitchen
+,Clean Water,Patients
+,Clean Water,Staff
+,Clean Water (Industrial),Power Station
+Extreme Temperature,Electrical Grid,Electricity
+Flood,Electrical Grid,
+Power Station,Electrical Grid,
+Storms,Electrical Grid,
+Electrical Grid,Electricity,Hospital
+Standby Generator,Electricity,Kitchen
+,Electricity,Water Treatment Plant
+,Extreme Temperature,C - Health and Wellbeing
+,Extreme Temperature,Electrical Grid
+,Extreme Temperature,Hospital
+,Extreme Temperature,Kitchen
+,Extreme Temperature,Meals
+,Extreme Temperature,Medicine
+,Extreme Temperature,Patients
+,Extreme Temperature,Road Network
+,Extreme Temperature,Staff
+,Flood,Electrical Grid
+,Flood,Hospital
+,Flood,Kitchen
+,Flood,Patients
+,Flood,Power Station
+,Flood,Road Network
+,Flood,Staff
+,Flood,Standby Generator
+,Flood,Trucks (Supply)
+,Flood,Water Treatment Plant
+,Floodplain,
+Clean Water,Hospital,Patients
+Electricity,Hospital,
+Extreme Temperature,Hospital,
+Flood,Hospital,
+Meals,Hospital,
+Staff,Hospital,
+Storms,Hospital,
+Clean Water,Kitchen,Trucks (Delivery)
+Electricity,Kitchen,
+Extreme Temperature,Kitchen,
+Flood,Kitchen,
+Storms,Kitchen,
+Trucks (Supply),Kitchen,
+Extreme Temperature,Meals,C - Food Insecurity
+Trucks (Delivery),Meals,C - Health and Wellbeing
+Trucks (Supply),Meals,Hospital
+,Meals,Patients
+,Meals,Staff
+Extreme Temperature,Medicine,C - Health and Wellbeing
+Trucks (Delivery),Medicine,Patients
+Trucks (Supply),Medicine,
+C - Food Insecurity,Patients,
+C - Health and Wellbeing,Patients,
+C - Water Insecurity,Patients,
+Clean Water,Patients,
+Extreme Temperature,Patients,
+Flood,Patients,
+Hospital,Patients,
+Meals,Patients,
+Medicine,Patients,
+Storms,Patients,
+Clean Water (Industrial),Power Station,Electrical Grid
+Flood,Power Station,
+Storms,Power Station,
+Extreme Temperature,Road Network,Trucks (Delivery)
+Flood,Road Network,Trucks (Supply)
+Storms,Road Network,
+C - Food Insecurity,Staff,Hospital
+C - Health and Wellbeing,Staff,
+C - Water Insecurity,Staff,
+Clean Water,Staff,
+Extreme Temperature,Staff,
+Flood,Staff,
+Meals,Staff,
+Storms,Staff,
+Flood,Standby Generator,Electricity
+Storms,Standby Generator,
+,Storms,Electrical Grid
+,Storms,Hospital
+,Storms,Kitchen
+,Storms,Patients
+,Storms,Power Station
+,Storms,Road Network
+,Storms,Staff
+,Storms,Standby Generator
+,Storms,Trucks (Supply)
+Kitchen,Trucks (Delivery),Meals
+Road Network,Trucks (Delivery),Medicine
+Flood,Trucks (Supply),Kitchen
+Road Network,Trucks (Supply),Meals
+Storms,Trucks (Supply),Medicine
+Water Treatment Plant,Water Pipeline,Clean Water
+Electricity,Water Treatment Plant,Water Pipeline
+Flood,Water Treatment Plant,

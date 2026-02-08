@@ -1,0 +1,79 @@
+[DEBUG] input JSON path: C:\Users\njlan\AppData\Local\Temp\cascade_network.json
+
+[Keystone Analysis] Step 1: Calculating sensitivity scores...
+[Keystone Analysis] Step 2-4: Tracing 4 consequence chains...
+[Keystone Analysis] Step 5: Calculating final keystone scores...
+[
+  {
+    "name": "Clean Water",
+    "failureProbability": 0.029989188505990028
+  },
+  {
+    "name": "Clean Water (Industrial)",
+    "failureProbability": 0.01
+  },
+  {
+    "name": "Electrical Grid",
+    "failureProbability": 0.029701000000000023
+  },
+  {
+    "name": "Electricity",
+    "failureProbability": 0.00029701000000000044
+  },
+  {
+    "name": "Floodplain",
+    "failureProbability": 0.01
+  },
+  {
+    "name": "Hospital",
+    "failureProbability": 0.09847832506026205
+  },
+  {
+    "name": "Kitchen",
+    "failureProbability": 0.05402193386886276
+  },
+  {
+    "name": "Meals",
+    "failureProbability": 0.07752936997377202
+  },
+  {
+    "name": "Medicine",
+    "failureProbability": 0.07752936997377202
+  },
+  {
+    "name": "Patients",
+    "failureProbability": 0.12471156945883466
+  },
+  {
+    "name": "Power Station",
+    "failureProbability": 0.019900000000000008
+  },
+  {
+    "name": "Road Network",
+    "failureProbability": 0.010000000000000009
+  },
+  {
+    "name": "Staff",
+    "failureProbability": 0.10441231303844677
+  },
+  {
+    "name": "Standby Generator",
+    "failureProbability": 0.010000000000000009
+  },
+  {
+    "name": "Trucks (Delivery)",
+    "failureProbability": 0.06585848352103738
+  },
+  {
+    "name": "Trucks (Supply)",
+    "failureProbability": 0.01990000000000002
+  },
+  {
+    "name": "Water Pipeline",
+    "failureProbability": 0.020191099501000016
+  },
+  {
+    "name": "Water Treatment Plant",
+    "failureProbability": 0.010294039900000008
+  }
+]
